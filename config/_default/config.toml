@@ -1,8 +1,8 @@
 # Change baseurl before deploy
 # baseurl = "https://blogs.mahanthyalla.in"
-baseURL = "https://mahanthyalla.in/blogs/"
+baseURL = "https://blogs.mahanthyalla.in/"
 languageCode = "en-us"
-title = "Mahanth Yalla"
+title = "Blog | Mahanth Yalla"
 
 # Theme i18n support
 # Available values: en, fr, id, ja, ko, pt-br, zh-cn, zh-tw, es, de, nl, it, th, el, uk, ar
